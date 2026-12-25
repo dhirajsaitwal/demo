@@ -1,0 +1,557 @@
+{
+  "hero": {
+    "role": "Software Engineer · Java & Spring Boot",
+    "summary": "I build scalable, high-performance web applications and robust backend systems with Java, Spring Boot, Angular and AWS. {years}+ years of experience.",
+    "buttons": {
+      "projects": "Projects",
+      "experience": "Experience",
+      "resume": "Resume",
+      "view_resume": "View Resume",
+      "download_resume": "Download Resume"
+    },
+    "modal": {
+      "profiles": {
+        "email": {
+          "name": "Email",
+          "description": "Direct professional contact"
+        }
+      }
+    }
+  },
+  "skills": {
+    "headings": {
+      "experience_snapshot": "Experience Snapshot"
+    },
+    "intro": {
+      "paragraph1": "I'm a software engineer with {years}+ years of experience building scalable web applications and backend systems. My core stack is Java, Spring Boot, Angular, AWS, Docker, MySQL, PostgreSQL and MongoDB.",
+      "paragraph2": "I have optimized backend APIs, reducing latency by 40% and improving throughput, designed and migrated a monolithic application to microservices, and worked with cross-functional teams to deliver ahead of schedule."
+    },
+    "mission": "I build software that is scalable, reliable and fast.",
+    "groups": [
+      {
+        "title": "Backend",
+        "text": "Services and APIs.",
+        "items": [
+          "Java",
+          "Spring Boot",
+          "Microservices",
+          "REST APIs"
+        ]
+      },
+      {
+        "title": "Data",
+        "text": "Relational and document databases.",
+        "items": [
+          "MySQL",
+          "PostgreSQL",
+          "MongoDB"
+        ]
+      },
+      {
+        "title": "Frontend",
+        "text": "Web interfaces.",
+        "items": [
+          "Angular"
+        ]
+      },
+      {
+        "title": "Cloud & DevOps",
+        "text": "Deployment and infrastructure.",
+        "items": [
+          "AWS EC2",
+          "AWS S3",
+          "AWS Lambda",
+          "Docker",
+          "Kubernetes",
+          "CI/CD",
+          "Apache Kafka"
+        ]
+      }
+    ]
+  },
+  "workExperience": {
+    "badge": "Career Timeline",
+    "heading": "Work Experience",
+    "description": "The roles behind the resume, with what I built in each.",
+    "duration_label": "Duration",
+    "key_impact": "Key Impact",
+    "present": "Present",
+    "less_than_month": "Less than 1 month",
+    "year": "year",
+    "years": "years",
+    "month": "month",
+    "months": "months",
+        "entries": [
+            {
+        "location": "Pune, India",
+        "role": "Technical Team Lead",
+        "summary": "Leading developers and guiding the delivery of Finixsoft's website and products.",
+        "highlights": [
+          "Guide and support developers as Technical Team Lead.",
+          "Guided the development of the Finixsoft website and Finix Med Billing.",
+          "Guided the development of Finix Jar Aqua and Finix HRMS.",
+          "Support application deployment."
+        ],
+        "tag": "Full-Time"
+      },
+      {
+        "location": "Pune, India",
+        "role": "Senior Software Engineer",
+        "summary": "Built the Intelligent HRMS, a web application for managing HR operations.",
+        "highlights": [
+          "Developed REST APIs with Spring Boot, JPA and Hibernate for HRMS modules.",
+          "Built employee, attendance and leave management features.",
+          "Added role-based access for Admin, HR, Managers and Employees.",
+          "Integrated the APIs with a React.js frontend."
+        ],
+        "tag": "Full-Time"
+      },
+      {
+        "location": "India",
+        "role": "Software Developer",
+        "summary": "Worked on DeliziaHR, a web-based payroll management system, using Spring Boot and microservices.",
+        "highlights": [
+          "Developed controller, service and DAO layers in Spring Boot.",
+          "Contributed to payroll, leave, loan, employee master, compliance and reimbursement modules.",
+          "Built Excel upload features for bulk data entry and updates.",
+          "Implemented payroll summary and analytics reports."
+        ],
+        "tag": "Full-Time"
+      },
+      {
+        "location": "Pune / Pimpri-Chinchwad, India",
+        "role": "Software Engineer",
+        "summary": "Worked on a Health Care System for multispecialty hospitals.",
+        "highlights": [
+          "Developed controller, service and repository layers in Spring Boot with MySQL.",
+          "Implemented DTOs for API requests and responses.",
+          "Worked on patient registration and pharmacy and lab billing.",
+          "Fixed bugs and analysed requirements."
+        ],
+        "tag": "Full-Time"
+      }
+    ]
+  },
+  "expertise": {
+    "items": [
+      {
+        "title": "APIs & Microservices",
+        "description": "Backend APIs and microservice architecture.",
+        "features": [
+          "REST APIs",
+          "Microservices",
+          "Performance Tuning"
+        ]
+      },
+      {
+        "title": "Backend Development",
+        "description": "Scalable backend systems with Java.",
+        "features": [
+          "Java",
+          "Spring Boot",
+          "Databases"
+        ]
+      },
+      {
+        "title": "Cloud & Delivery",
+        "description": "Running applications in the cloud.",
+        "features": [
+          "AWS",
+          "Docker",
+          "Technical Leadership"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Get In Touch",
+    "subheading": "A question, an idea, or a project to talk about? I'm happy to hear from you.",
+    "form_heading": "Send Message",
+    "recaptcha_unavailable": "reCAPTCHA is unavailable in this environment.",
+    "alert_recaptcha": "Please complete the reCAPTCHA before submitting.",
+    "status": {
+      "success_title": "Success!",
+      "success_body": "Message sent successfully! I'll get back to you soon.",
+      "error": "❌ Error sending message. Please try again or contact me directly.",
+      "config_missing": "Contact form is not configured in this environment. Please use the email link instead.",
+      "not_configured": "Contact form is not configured here. Please use the email link to get in touch."
+    },
+    "form": {
+      "name": "Your Name",
+      "email": "Email Address",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Message",
+      "submitting": "Sending..."
+    },
+    "contact_info": [
+      {
+        "title": "Email",
+        "value": "saitwaldhirajkumar@gmail.com"
+      },
+      {
+        "title": "Location",
+        "value": "Pune, India"
+      },
+      {
+        "title": "Current Role",
+        "value": "Technical Team Lead at Finixsoft Technologies"
+      },
+      {
+        "title": "Availability",
+        "value": "Open to interesting conversations"
+      }
+    ]
+  },
+  "projects": {
+    "heading": "Featured Projects",
+    "subheading": "Selected work: booking systems, dashboards and small tools.",
+    "filters": [
+      {
+        "id": "all",
+        "name": "All Projects"
+      },
+      {
+        "id": "studies",
+        "name": "Case Studies"
+      },
+      {
+        "id": "public",
+        "name": "Public Repos"
+      },
+      {
+        "id": "fullstack",
+        "name": "Full-Stack"
+      },
+      {
+        "id": "web",
+        "name": "Web Apps"
+      }
+    ],
+    "card": {
+      "github_title": "View on GitHub"
+    },
+    "toggle": {
+      "show_less": "Show Less",
+      "view_all": "View All Projects",
+      "showing": "Showing {visible} of {total}"
+    },
+    "modal": {
+      "overview": "Project Overview",
+      "technologies": "Technologies Used",
+      "key_features": "Key Features",
+      "dev_details": "Development Details",
+      "private_repo": "Private Repository",
+      "view_github": "View on GitHub",
+      "close": "Close"
+    },
+    "items": [
+            {
+        "id": 1,
+        "title": "Finixsoft Technologies Website",
+        "description": "The live company website of Finixsoft Technologies. I built its frontend.",
+        "features": ["Responsive Design", "Company Information", "Live in Production"],
+        "study": {
+          "tagline": "The company website of Finixsoft Technologies, with the frontend built by me and live today.",
+          "meta": [
+            { "label": "Role", "value": "Frontend developer" },
+            { "label": "Year", "value": "2026" },
+            { "label": "Source", "value": "Private, built at work" }
+          ],
+          "numbers": [
+            { "value": "Live", "label": "in production today" },
+            { "value": "3", "label": "screen sizes: phone, tablet, desktop" },
+            { "value": "2026", "label": "year built" }
+          ],
+          "problem": {
+            "title": "A home for the company online",
+            "paragraphs": [
+              "Finixsoft Technologies needed a website to present the company and its work to visitors.",
+              "I built the frontend of the site, which is now live."
+            ]
+          },
+          "built": [
+            { "title": "Pages and layout", "text": "The pages and sections that present the company." },
+            { "title": "Responsive design", "text": "A layout that adapts to phones, tablets and desktops." }
+          ],
+          "flow": {
+            "title": "How a visitor uses the site",
+            "lanes": [
+              { "title": "Arrive", "items": ["Opens the website"] },
+              { "title": "Explore", "items": ["Reads about the company"] },
+              { "title": "Contact", "items": ["Finds how to get in touch"] }
+            ],
+            "note": "The aim is to help visitors understand the company and reach it easily."
+          },
+          "hard": [
+            { "title": "Working on every screen", "text": "Keeping the layout clear and usable from small phones to wide desktops." }
+          ],
+          "screens": []
+        }
+      },
+            {
+        "id": 2,
+        "title": "Finix Med Billing",
+        "description": "A medical billing system for managing patient bills, payments and reports, built at Finixsoft Technologies.",
+        "features": ["Patient Billing", "Payment Tracking", "Billing Reports", "Role-Based Access"],
+        "study": {
+          "tagline": "A medical billing system that keeps bills, payments and reports in one place.",
+          "meta": [
+            { "label": "Role", "value": "Technical Team Lead" },
+            { "label": "Year", "value": "2026" },
+            { "label": "Source", "value": "Private, built at work" }
+          ],
+          "numbers": [],
+          "problem": {
+            "title": "Billing that is hard to track",
+            "paragraphs": [
+              "Medical billing involves patient details, services, charges and payments, which are hard to follow when they are kept in separate places.",
+              "Finix Med Billing brings them into one system, so staff can create bills and see what has been paid and what is pending."
+            ]
+          },
+          "built": [
+            { "title": "Billing", "text": "Creating bills from patient details and the services provided." },
+            { "title": "Payments", "text": "Recording payments and showing pending balances." },
+            { "title": "Reports", "text": "Summaries of billing and collections." },
+            { "title": "Access control", "text": "Users see the screens that match their role." }
+          ],
+          "flow": {
+            "title": "How a bill is processed",
+            "lanes": [
+              { "title": "Patient", "items": ["Details are recorded"] },
+              { "title": "Services", "items": ["Charges are added"] },
+              { "title": "Bill", "items": ["Invoice is generated"] },
+              { "title": "Payment", "items": ["Status is updated"] }
+            ],
+            "note": "Every bill can be followed from creation to payment."
+          },
+          "hard": [
+            { "title": "Accurate totals", "text": "Keeping charges, payments and balances consistent with each other." }
+          ],
+          "screens": []
+        }
+      },
+            {
+        "id": 3,
+        "title": "Finix Jar Aqua",
+        "description": "A management system for water jar suppliers, covering orders, deliveries, customers and payments.",
+        "features": ["Order Management", "Delivery Tracking", "Customer Records", "Payments & Dues"],
+        "study": {
+          "tagline": "One dashboard for a water jar supplier to manage orders, deliveries and payments.",
+          "meta": [
+            { "label": "Role", "value": "Technical Team Lead" },
+            { "label": "Year", "value": "2026" },
+            { "label": "Source", "value": "Private, built at work" }
+          ],
+          "numbers": [],
+          "problem": {
+            "title": "Daily deliveries that are hard to track",
+            "paragraphs": [
+              "A water jar supplier has to follow orders, deliveries and payments every day, which is difficult on paper.",
+              "Finix Jar Aqua brings them into one system with a dashboard showing the day's activity."
+            ]
+          },
+          "built": [
+            { "title": "Dashboard", "text": "An overview of orders, deliveries, collections and sales." },
+            { "title": "Orders and deliveries", "text": "Recording orders and following them until delivery." },
+            { "title": "Customers", "text": "Customer details in one place." },
+            { "title": "Payments", "text": "Recording collections and seeing outstanding dues." }
+          ],
+          "flow": {
+            "title": "From order to payment",
+            "lanes": [
+              { "title": "Order", "items": ["Customer order is recorded"] },
+              { "title": "Delivery", "items": ["Jars are delivered"] },
+              { "title": "Payment", "items": ["Collection is recorded"] },
+              { "title": "Dashboard", "items": ["Totals are updated"] }
+            ],
+            "note": "The owner can see the day's business on one screen."
+          },
+          "hard": [
+            { "title": "Keeping records consistent", "text": "Matching orders, deliveries and payments for each customer." }
+          ],
+          "screens": []
+        }
+      },
+      {
+        "id": 4,
+        "title": "Team Task Board",
+        "description": "Kanban board for small teams, built with React and TypeScript, with drag and drop and a simple Node.js API.",
+        "features": [
+          "Drag and Drop",
+          "Labels & Due Dates",
+          "Keyboard Shortcuts"
+        ],
+        "developmentDetails": [
+          {
+            "label": "Architecture",
+            "text": "A React front end and a small Node.js API over SQLite."
+          },
+          {
+            "label": "Business Value",
+            "text": "A lightweight board that a team can host itself."
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Personal Website",
+        "description": "This site: a portfolio built with React, Vite and Tailwind CSS, pre-rendered to static HTML and hosted on GitHub Pages.",
+        "features": [
+          "Pre-rendered HTML",
+          "English & German",
+          "Light & Dark Theme"
+        ],
+        "developmentDetails": [
+          {
+            "label": "Architecture",
+            "text": "React pages rendered to plain HTML when the site is built."
+          },
+          {
+            "label": "Business Value",
+            "text": "Fast, accessible and free to host."
+          }
+        ]
+      }
+    ]
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "available": "Technical Team Lead at Finixsoft Technologies",
+    "menu": "Menu",
+    "close": "Close",
+    "theme": "Toggle theme",
+    "nav": {
+      "about": "About",
+      "experience": "Experience",
+      "expertise": "Focus",
+      "projects": "Work",
+      "contact": "Contact"
+    },
+    "hero": {
+      "greeting": "Hi, I'm Dhirajkumar Saitwal",
+      "headline_a": "I build",
+      "headline_em": "dependable",
+      "headline_b": "software that scales.",
+      "cta_work": "View my work",
+      "cta_contact": "Get in touch",
+      "stack_label": "Working with",
+      "role_short": "Software Engineer",
+      "now": "Currently at"
+    },
+    "about": {
+      "achievements": "GitHub achievements",
+      "eyebrow": "About",
+      "heading_a": "Building the tools",
+      "heading_em": "people rely on",
+      "location": "Based in",
+      "location_value": "Pune",
+      "local_time": "Local time",
+      "skills": "Technical skills",
+      "mission": "Mission",
+      "region": "Maharashtra, India"
+    },
+    "experience": {
+      "eyebrow": "Experience"
+    },
+    "expertise": {
+      "eyebrow": "Focus",
+      "heading_a": "Where I add the",
+      "heading_em": "most value"
+    },
+    "projects": {
+      "eyebrow": "Selected work",
+      "details": "Details",
+      "source": "Source",
+      "private": "Private repository",
+      "live": "Live site",
+      "count": "{count} projects",
+      "featured": "Featured"
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "heading_a": "Let's build",
+      "heading_em": "something",
+      "heading_b": "together.",
+      "copy": "Copy email",
+      "copied": "Copied to clipboard",
+      "or": "or send a message",
+      "response": "I usually reply within 24 hours.",
+      "recaptcha_hint": "Verification loads when you start typing.",
+      "incomplete": "Please fill in your name, subject and message."
+    },
+    "sponsor": {
+      "title": "Sponsor my open-source work",
+      "text": "My projects are free and open source. Sponsoring helps me keep building them.",
+      "short": "Sponsor"
+    },
+    "footer": {
+      "rights": "All rights reserved.",
+      "top": "Back to top",
+      "built": "Designed & built with React, Vite and Tailwind CSS.",
+      "local": "India",
+      "privacy": "Privacy Policy"
+    },
+    "cmd": {
+      "open": "Open command menu",
+      "placeholder": "Type a command or search…",
+      "empty": "No results found.",
+      "nav": "Navigate",
+      "actions": "Actions",
+      "links": "Links",
+      "theme": "Toggle light / dark theme",
+      "lang": "Auf Deutsch wechseln",
+      "resume": "Download resume",
+      "view_resume": "View resume",
+      "copy": "Copy email address",
+      "hint_select": "select",
+      "hint_nav": "navigate",
+      "hint_close": "close"
+    },
+    "a11y": {
+      "nav": "Primary",
+      "language": "Language",
+      "filter": "Filter projects",
+      "portrait": "Portrait of Dhirajkumar Saitwal"
+    },
+    "meta": {
+      "title": "Dhirajkumar Saitwal — Software Engineer · Java & Spring Boot",
+      "description": "Software engineer in Pune, India, building scalable web applications and backend systems with Java, Spring Boot, Angular and AWS."
+    },
+    "study": {
+      "eyebrow": "Case study",
+      "back": "All work",
+      "read": "Read the case study",
+      "built": "What I built",
+      "hard": "The hard parts",
+      "screens": "Screens",
+      "previous_screen": "Previous screen",
+      "next_screen": "Next screen",
+      "stack": "Stack",
+      "next": "Next case study",
+      "cta_title": "Want to talk about a project like this?",
+      "cta": "Get in touch",
+      "group": "Case studies"
+    },
+    "activity": {
+      "eyebrow": "On GitHub",
+      "heading_a": "What I've shipped",
+      "heading_em": "lately",
+      "lead": "My contributions on GitHub, and the latest releases and commits from my public repositories, refreshed every day.",
+      "less": "Less",
+      "more": "More",
+      "releases": "Latest releases",
+      "commits": "Recent commits",
+      "updated": "Updated {date}",
+      "profile": "GitHub profile",
+      "total_recent": "contributions in the last 12 months",
+      "total_year": "contributions in {year}",
+      "recent": "Last 12 months",
+      "years": "Show contributions for",
+      "day": "{count} contributions on {date}",
+      "day_one": "1 contribution on {date}",
+      "day_none": "No contributions on {date}",
+      "hint": "Point at a day to see its contributions."
+    }
+  }
+}

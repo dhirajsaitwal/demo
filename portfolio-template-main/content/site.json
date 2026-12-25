@@ -1,0 +1,66 @@
+{
+  "name": "Dhirajkumar Saitwal",
+  "initials": "DS",
+  "url": "https://your-username.github.io",
+  "email": "saitwaldhirajkumar@gmail.com",
+  "location": "Pune, India",
+  "timezone": "Asia/Kolkata",
+  "timezoneLabel": "IST",
+  "careerStart": "2020-12-01",
+  "github": "",
+  "umamiWebsiteId": "",
+  "portrait": "/images/portrait-2.png",
+  "socialImage": "/images/social.png",
+  "shortDescription": "Software engineer in Pune, India, building scalable web applications and backend systems with Java, Spring Boot, Angular and AWS.",
+  "person": {
+    "jobTitle": "Technical Team Lead",
+    "employer": "Finixsoft Technologies",
+    "locality": "Pune",
+    "country": "India",
+    "knowsAbout": [
+      "Java",
+      "Spring Boot",
+      "Angular",
+      "Microservices",
+      "REST APIs",
+      "AWS",
+      "Docker",
+      "MySQL",
+      "PostgreSQL",
+      "MongoDB"
+    ]
+  },
+  "socials": [
+    {
+      "id": "github",
+      "name": "GitHub",
+      "url": "https://github.com/dhirajkumarsaitwal",
+      "handle": "@dhirajkumarsaitwal"
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/dhirajkumar-saitwal-b8892a244",
+      "handle": "in/dhirajkumar-saitwal-b8892a244"
+    }
+  ],
+  "sponsor": "",
+  "resume": {
+    "en": {
+      "href": "/assets/resume.pdf",
+      "fileName": "Dhirajkumar_Saitwal_Resume.pdf"
+    }
+  },
+  "stack": [
+    "Java",
+    "Spring Boot",
+    "Angular",
+    "Microservices",
+    "REST APIs",
+    "AWS",
+    "Docker",
+    "MySQL",
+    "PostgreSQL",
+    "MongoDB"
+  ]
+}

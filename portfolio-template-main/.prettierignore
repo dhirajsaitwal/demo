@@ -1,0 +1,7 @@
+dist
+package-lock.json
+index.html
+*.md
+content/email/*.tmpl
+content/public
+.vite

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Robin Hartmann</title>
+  <meta name="description" content="How this site handles visitor data." />
+  <link rel="canonical" href="https://your-username.github.io/privacy/" />
+  <link rel="icon" href="/images/favicons/favicon.ico" sizes="any" />
+  <script>
+    // Follow the theme and language chosen on the main site.
+    try {
+      var theme = localStorage.getItem("theme");
+      if (theme) document.documentElement.classList.add(theme);
+      var lang = localStorage.getItem("lang") || navigator.language.slice(0, 2);
+      if (lang === "de" && !location.hash) location.replace("#de");
+    } catch (e) {}
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #fafafa;
+      --fg: #18181b;
+      --muted: #52525b;
+      --line: #e4e4e7;
+      --accent: #4f46e5;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not(.light) {
+        color-scheme: dark;
+        --bg: #09090b;
+        --fg: #fafafa;
+        --muted: #a1a1aa;
+        --line: #27272a;
+        --accent: #a5b4fc;
+      }
+    }
+
+    :root.dark {
+      color-scheme: dark;
+      --bg: #09090b;
+      --fg: #fafafa;
+      --muted: #a1a1aa;
+      --line: #27272a;
+      --accent: #a5b4fc;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    main {
+      max-width: 44rem;
+      margin: 0 auto;
+      padding: 2rem 1rem 5rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.875rem;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin: 3rem 0 0.5rem;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      line-height: 1.35;
+      margin: 2.25rem 0 0.25rem;
+    }
+
+    p,
+    li,
+    td {
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid var(--line);
+      margin: 4rem 0 0;
+    }
+
+    .table {
+      overflow-x: auto;
+      margin-top: 0.75rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+    }
+
+    th,
+    td {
+      padding: 0.6rem 0.75rem 0.6rem 0;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    code {
+      font-family: ui-monospace, Consolas, monospace;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <nav>
+      <a href="/">← Robin Hartmann</a>
+    </nav>
+
+    <h1>Privacy Policy</h1>
+    <p>Last updated: 15 November 2026</p>
+
+    <h2>1. Who is responsible</h2>
+    <p>Robin Hartmann, Leipzig, Germany<br />Email: <a href="mailto:robin@example.com">robin@example.com</a></p>
+
+    <h2>2. Hosting</h2>
+    <p>This site is hosted on GitHub Pages by GitHub, Inc. (USA). When you visit, GitHub processes technical data such as your IP address to deliver the site and keep it secure. The legal basis is my legitimate interest in running a secure website (Art. 6(1)(f) GDPR).</p>
+
+    <h2>3. No analytics and no cookies</h2>
+    <p>This site uses no analytics and sets no cookies of its own. It remembers your theme in your browser's local storage (<code>theme</code>), which stays in your browser and is not sent to me. Fonts are served from this site, not from a third party.</p>
+
+    <h2>4. Contact form</h2>
+    <p>If you send a message, your name, email address, subject, message and time zone are processed by EmailJS to deliver it to me and to send you a confirmation. I use your message only to reply to you and delete it when it is no longer needed. The legal basis is Art. 6(1)(b) or (f) GDPR.</p>
+    <p>When you start using the form, Google reCAPTCHA loads to prevent spam. Google receives technical data such as your IP address and may set cookies. The legal basis is my legitimate interest in preventing abuse (Art. 6(1)(f) GDPR). To avoid it, email me directly.</p>
+
+    <h2>5. Your rights</h2>
+    <p>You have the right to access, correct, delete or restrict your data, to data portability, to object to processing, and to withdraw consent with effect for the future. Email me to use these rights. You can also complain to a data protection authority. Mine is the Saxon Data Protection and Transparency Commissioner.</p>
+    <p>You are not required to provide personal data to read this site, and I do not use automated decision-making.</p>
+  </main>
+</body>
+
+</html>
